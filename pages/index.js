@@ -1,17 +1,8 @@
-import data from '../../data/companies.json';
-
-export default function Companies() {
+export default function Home() {
   return (
-    <div>
-      <h1>Companies</h1>
-
-      {data.map(c => (
-        <div key={c.id}>
-          <a href={`/companies/${c.id}`}>
-            {c.name}
-          </a>
-        </div>
-      ))}
+    <div style={{ padding: "40px" }}>
+      <h1>VC Scout Dashboard</h1>
+      <p>Go to /companies to view companies list.</p>
     </div>
   );
 }

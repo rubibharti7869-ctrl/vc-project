@@ -1,0 +1,18 @@
+[
+  {
+    "id": "1",
+    "name": "SynthAI",
+    "sector": "AI",
+    "stage": "Seed",
+    "description": "AI copilots for finance teams",
+    "website": "https://example.com"
+  },
+  {
+    "id": "2",
+    "name": "HealthSync",
+    "sector": "Health",
+    "stage": "Series A",
+    "description": "Healthcare workflow automation",
+    "website": "https://example.com"
+  }
+]
