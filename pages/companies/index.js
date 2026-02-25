@@ -1,6 +1,6 @@
 import { useState } from "react";
 import Link from "next/link";
-import companies from "../../data/companies.json";
+import companies from "data/companies.json";
 
 export default function Companies() {
   const [search, setSearch] = useState("");
